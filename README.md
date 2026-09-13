@@ -1,8 +1,4 @@
-# Nicola
-
-I work on autonomous vehicles at Waymo. Outside of work, I build software and work on robotics and woodworking projects.
-
-The projects here are personal and independent of my work at Waymo.
+I work on autonomous vehicles at Waymo. Outside of work, I build software, work on robotics and woodworking projects. The projects here are personal and independent of my work.
 
 ## Projects
 
@@ -14,11 +10,9 @@ The projects here are personal and independent of my work at Waymo.
 
 **[Kerf Your Enthusiasm](https://github.com/giaggiola/Kerf-Your-Enthusiasm)** — Woodworking toolkit with cut list optimization and workshop calculators.
 
-**[Ops](https://github.com/giaggiola/eilish-ops)** — Operations platform for product development, inventory, orders, and finance.
+**[Ops](https://github.com/giaggiola/eilish-ops)** — Operations platform for fashion e-commerce: inventory, orders, leads, and finance.
 
-**[Messaging](https://github.com/giaggiola/eilish-messaging)** — Customer messaging engine with commerce event integration and email delivery.
-
-**[Just Transcribe](https://github.com/giaggiola/audio-transcription)** — Audio transcription tool.
+**[Messaging](https://github.com/giaggiola/eilish-messaging)** — Klavyo alternative
 
 ## Elsewhere
 
