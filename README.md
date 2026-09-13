@@ -1,22 +1,24 @@
-# Hey, I'm Nicola
+# Nicola
 
-I build things — apps, tools, robots, furniture, the occasional company. By day I work on autonomous vehicles at Waymo. The rest of the time I make stuff for fun.
+I work on autonomous vehicles at Waymo. Outside of work, I build software and work on robotics and woodworking projects.
 
-Everything here is a personal project. No grand open-source ambitions, no corporate tie-ins — just things I wanted to exist, so I built them.
+The projects here are personal and independent of my work at Waymo.
 
 ## Projects
 
-**[Topoi](https://github.com/nmacchitella/topoi)** — Personal map app for saving, organizing, and sharing your favorite places.
+**[Topoi](https://github.com/nmacchitella/topoi)** — Personal map app for saving, organizing, and sharing places.
 
 **[Potatoes](https://github.com/nmacchitella/potatoes-app)** — Family kitchen app for recipes, meal planning, and shopping lists.
 
-**[Hatch](https://github.com/nmacchitella/hatch)** — Swipe on baby names with your partner — match on your favorites.
+**[Hatch](https://github.com/nmacchitella/hatch)** — Baby name app for partners to compare preferences and find shared favorites.
 
-**[Kerf Your Enthusiasm](https://github.com/nmacchitella/Kerf-Your-Enthusiasm)** — A lame joke, and an app for woodworkers.
+**[Kerf Your Enthusiasm](https://github.com/nmacchitella/Kerf-Your-Enthusiasm)** — Woodworking toolkit with cut list optimization and workshop calculators.
 
-**[Mezzo Marinaio](https://github.com/nmacchitella/mezzo-marinaio)** — MCP server for running Claude Code in one-shot mode with configurable safety.
+**[Ops](https://github.com/nmacchitella/eilish-ops)** — Operations platform for product development, inventory, orders, and finance.
 
-**[Just Transcribe](https://github.com/nmacchitella/audio-transcription)** — Because no one should transcribe three hours of architects talking by hand.
+**[Messaging](https://github.com/nmacchitella/eilish-messaging)** — Customer messaging engine with commerce event integration and email delivery.
+
+**[Just Transcribe](https://github.com/nmacchitella/audio-transcription)** — Audio transcription tool.
 
 ## Elsewhere
 
